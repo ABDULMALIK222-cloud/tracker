@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Expense Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <h1> Personal Expense Tracker</h1>
+                <ul class="expense">
+                  <li>Track</li>
+                  <li>Manage</li>
+                  <li>Save</li>
+                </ul>
+            </div>
+
+            <button class="add-btn">+ Add Expense</button>
+        </header>
+
+
+        <!-- Summary Cards -->
+        <section class="expenses">
+
+            <div class="card income">
+                <h3>Total Income</h3>
+                <h2>₹50,000</h2>
+                <p>Monthly earnings</p>
+            </div>
+
+            <div class="card expense">
+                <h3>Total Expenses</h3>
+                <h2>₹18,500</h2>
+                <p>Monthly spending</p>
+            </div>
+
+            <div class="card Weekly">
+                <h3>Weekly Expense</h3>
+                <h2>₹3,450</h2>
+                <p>Weekly spending</p>
+            </div>
+
+            <div class="card balance">
+                <h3>Available Balance</h3>
+                <h2>₹28,050</h2>
+                <p>Remaining amount</p>
+            </div>
+
+        </section>
+
+
+        <!-- Expense Form -->
+        <section class="Monthly-expense">
+
+            <h2>Add New Expense</h2>
+
+            <form class="expense-form">
+
+                <div class="form-items">
+                    <label>Expense Name</label>
+                    <input type="text" placeholder="Enter expense name">
+                </div>
+
+                <div class="form-items">
+                    <label>Amount</label>
+                    <input type="number" placeholder="Enter amount">
+                </div>
+
+                <div class="form-items">
+                    <label>Category</label>
+                    <select>
+                        <option value="">Select category</option>
+                        <option>Food</option>
+                        <option>Travel</option>
+                        <option>Shopping</option>
+                        <option>Movies</option>
+                        <option>Fuel</option>
+                        <option>Bills</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-items">
+                    <label>Date</label>
+                    <input type="date">
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Save Expense
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Expense History -->
+        <section class="history">
+
+            <h2>Recent Transactions</h2>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Expense</th>
+                            <th>Category</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Groceries</td>
+                            <td>Food</td>
+                            <td>14 Dec 2026</td>
+                            <td>₹2,000</td>
+                            <td>
+                                <button class="edit-btn">Edit</button>
+                                <button class="delete-btn">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>New Shoes</td>
+                            <td>Shopping</td>
+                            <td>14 Dec 2026</td>
+                            <td>₹2,300</td>
+                            <td>
+                                <button class="edit-btn">Edit</button>
+                                <button class="delete-btn">Delete</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Petrol</td>
+                            <td>Travel</td>
+                            <td>14 Dec 2026</td>
+                            <td>₹1,500</td>
+                            <td>
+                                <button class="edit-btn">Edit</button>
+                                <button class="delete-btn">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
