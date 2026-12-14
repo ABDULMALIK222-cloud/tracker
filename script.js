@@ -206,13 +206,13 @@ function updateSummary() {
     const balance = totalIncome - totalExpenses;
 
     totalIncomeElement.textContent =
-        ₹${totalIncome.toLocaleString("en-IN")};
+        `₹${totalIncome.toLocaleString("en-IN")}`;
 
     totalExpenseElement.textContent =
-        ₹${totalExpenses.toLocaleString("en-IN")};
+        `₹${totalExpenses.toLocaleString("en-IN")}`;
 
     balanceElement.textContent =
-        ₹${balance.toLocaleString("en-IN")};
+        `₹${balance.toLocaleString("en-IN")}`;
 
 }
 
